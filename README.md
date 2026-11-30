@@ -5,13 +5,13 @@ Dies ist ein neues Profil, auf dem ich kleinere Projekte, Experimente und Dinge,
 [![Gmail Badge](https://img.shields.io/badge/-MAH260083@spengergasse.at-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:MAH260083@spengergasse.at)](mailto:MAH260083@spengergasse.at)
 
 
-Kenntnisse 
+# 💻Kenntnisse 
 
 Python, Java
 Wordpress, Figma,  Hostinger
 Git, Github
 ---
- Etwas über mich
+# 🙋Etwas über mich
 - 🐟Ich habe einen Fisch
 - 🏔️ Ich gehe gerne wandern, besonders in Bergen mit einer Hütte als Ziel. 
 - 🧠Ich lerne am liebsten durch Verstehen und logisches Herleiten, anstatt auswendig zu lernen.
