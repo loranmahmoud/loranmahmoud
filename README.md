@@ -5,7 +5,7 @@ Dies ist ein neues Profil, auf dem ich kleinere Projekte, Experimente und Dinge,
 [![Gmail Badge](https://img.shields.io/badge/-MAH260083@spengergasse.at-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:MAH260083@spengergasse.at)](mailto:MAH260083@spengergasse.at)
 
 
-#💻 Kenntnisse 
+# 💻 Kenntnisse 
 
 Python, Java
 Wordpress, Figma,  Hostinger
