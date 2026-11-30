@@ -1,16 +1,16 @@
-## Hi there 👋
+## Hallo, ich bin Loran 👋 
+Ich besuche derzeit die HTL Spengergasse in Wien mit Schwerpunkt Informatik und Informationstechnik.
+Dies ist ein neues Profil, auf dem ich kleinere Projekte, Experimente und Dinge, an denen ich aktuell arbeite, hochladen werde. Alles hier ist von Grund auf selbst erstellt.
+[![Gmail Badge](https://img.shields.io/badge/-MAH260083@spengergasse.at-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:MAH260083@spengergasse.at)](mailto:MAH260083@spengergasse.at)
 
-<!--
-**loranmahmoud/loranmahmoud** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+💻 Kenntnisse 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Python, Java
+Wordpress, Figma,  Hostinger
+Git, Github
+---
+# Etwas über mich
+- 🐟Ich habe einen Fisch
+- 🏔️ Ich gehe gerne wandern, besonders in Bergen mit einer Hütte 
+- 🧠Ich lerne am liebsten durch Verstehen und logisches Herleiten, anstatt Inhalte auswendig zu lernen.
